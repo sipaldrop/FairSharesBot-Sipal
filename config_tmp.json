@@ -1,0 +1,36 @@
+{
+  "api": {
+    "baseUrl": "https://api.fairshares.app",
+    "appUrl": "https://fairshares.app",
+    "endpoints": {
+      "userInfo": "/user/info",
+      "taskList": "/task/list",
+      "taskProgress": "/task/progress",
+      "completeTask": "/task/complete"
+    }
+  },
+  "scheduler": {
+    "checkIntervalMinutes": 60,
+    "dailyResetHourUTC": 0,
+    "maxActionsPerSession": 10,
+    "sessionCooldownMinutes": 30
+  },
+  "delays": {
+    "betweenAccountsMs": 5000,
+    "betweenTasksMs": 3000,
+    "pageWarmupMs": 2000,
+    "variationPercent": 20,
+    "humanThinkingMinMs": 1000,
+    "humanThinkingMaxMs": 3000
+  },
+  "retry": {
+    "maxRetries": 3,
+    "baseDelayMs": 2000,
+    "maxDelayMs": 10000
+  },
+  "dummyPages": [
+    "/dashboard",
+    "/leaderboard",
+    "/profile"
+  ]
+}

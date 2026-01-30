@@ -1,0 +1,13 @@
+[
+    {
+        "name": "Account 1 (Auto Mode)",
+        "privateKey": "0xYOUR_PRIVATE_KEY_HERE",
+        "proxy": "http://user:pass@ip:port"
+    },
+    {
+        "name": "Account 2 (Safe Mode - No PK)",
+        "walletAddress": "0xYOUR_WALLET_ADDRESS",
+        "authToken": "ey...YOUR_JWT_TOKEN...",
+        "proxy": ""
+    }
+]
